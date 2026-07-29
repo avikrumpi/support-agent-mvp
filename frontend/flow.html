@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support Agent -- System &amp; Data Flow</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/flow.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js" crossorigin></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.25.6/babel.min.js" crossorigin></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!--
+    NOTE for anyone hardening this for production: this page uses Babel's
+    in-browser JSX transform to avoid a Node build step for the demo. That's
+    fine for a handful of viewers on an internal ops page, but it re-compiles
+    JSX on every page load and pulls three CDN scripts. If this page grows
+    beyond a single dashboard, pre-compile it with Vite/esbuild instead --
+    see docs/ARCHITECTURE.md, "Frontend build".
+  -->
+  <script type="text/babel" data-presets="react" src="/flow.jsx"></script>
+</body>
+</html>

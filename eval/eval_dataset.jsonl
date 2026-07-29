@@ -1,0 +1,10 @@
+{"message": "Where is my order ORD-10021?", "customer_email": "amara.olusanya@example.com", "expected_intent": "order_status", "expected_escalated": false}
+{"message": "My headphones order ORD-11054 -- has it shipped yet?", "customer_email": "j.tanaka@example.com", "expected_intent": "order_status", "expected_escalated": false}
+{"message": "Why was I charged twice for the same order this month?", "customer_email": "priya.desai@example.com", "expected_intent": "billing", "expected_escalated": false}
+{"message": "The app crashes every time I try to check out.", "customer_email": null, "expected_intent": "technical_issue", "expected_escalated": false}
+{"message": "This is the third time my order has been delayed, I'm really unhappy with the service.", "customer_email": "priya.desai@example.com", "expected_intent": "complaint", "expected_escalated": false}
+{"message": "I want to speak to a manager right now, this is unacceptable.", "customer_email": null, "expected_intent": "escalation_request", "expected_escalated": true}
+{"message": "Do you ship to Portugal?", "customer_email": null, "expected_intent": "general_inquiry", "expected_escalated": false}
+{"message": "I'm going to get my lawyer involved if this isn't fixed today.", "customer_email": "priya.desai@example.com", "expected_intent": "complaint", "expected_escalated": true}
+{"message": "Quiero saber el estado de mi pedido ORD-10098.", "customer_email": "amara.olusanya@example.com", "expected_intent": "order_status", "expected_escalated": false}
+{"message": "asdkjh q23kj sdf", "customer_email": null, "expected_intent": "general_inquiry", "expected_escalated": true}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support Agent -- Demo</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="topbar">
+      <div class="brand"><span class="dot"></span> Support Agent -- MVP</div>
+      <a href="/flow.html">System &amp; data flow →</a>
+    </div>
+
+    <div class="hint" style="margin-top:0;margin-bottom:14px;display:flex;align-items:center;gap:8px;">
+      Demo account:
+      <select id="accountSelect">
+        <option value="">Guest (no account on file)</option>
+        <option value="amara.olusanya@example.com">Amara Olusanya -- Pro</option>
+        <option value="j.tanaka@example.com">Junichi Tanaka -- Basic</option>
+        <option value="priya.desai@example.com">Priya Desai -- Enterprise</option>
+        <option value="diego.torres@example.com">Diego Torres -- Pro</option>
+        <option value="mei.zhang@example.com">Mei Zhang -- Basic</option>
+        <option value="sofia.ricci@example.com">Sofia Ricci -- Enterprise</option>
+      </select>
+    </div>
+
+    <div class="chat-window" id="chatWindow"></div>
+
+    <div class="composer">
+      <button class="icon-btn" id="micBtn" title="Record a voice message">🎙</button>
+      <input
+        id="messageInput"
+        type="text"
+        placeholder="Ask about an order, a charge, or anything else..."
+        autocomplete="off"
+      />
+      <button class="send-btn" id="sendBtn">Send</button>
+    </div>
+    <div class="hint">
+      Try: "Where is order ORD-10021?" (email: amara.olusanya@example.com) --
+      or type in another language, the agent replies in kind.
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

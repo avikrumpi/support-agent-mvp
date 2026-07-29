@@ -1,0 +1,182 @@
+{
+  "accounts": {
+    "amara.olusanya@example.com": {
+      "name": "Amara Olusanya",
+      "plan": "Pro",
+      "member_since": "2023-02-11",
+      "orders": [
+        {
+          "order_id": "ORD-10021",
+          "item": "Wireless Keyboard",
+          "status": "shipped",
+          "eta": "2026-07-29"
+        },
+        {
+          "order_id": "ORD-10098",
+          "item": "USB-C Hub",
+          "status": "delivered",
+          "eta": "2026-07-20"
+        }
+      ]
+    },
+    "j.tanaka@example.com": {
+      "name": "Junichi Tanaka",
+      "plan": "Basic",
+      "member_since": "2024-11-03",
+      "orders": [
+        {
+          "order_id": "ORD-11054",
+          "item": "Noise-Cancelling Headphones",
+          "status": "processing",
+          "eta": "2026-08-02"
+        }
+      ]
+    },
+    "priya.desai@example.com": {
+      "name": "Priya Desai",
+      "plan": "Enterprise",
+      "member_since": "2021-06-30",
+      "orders": [
+        {
+          "order_id": "ORD-09873",
+          "item": "Laptop Stand",
+          "status": "delayed",
+          "eta": "2026-08-10"
+        }
+      ]
+    },
+    "diego.torres@example.com": {
+      "name": "Diego Torres",
+      "plan": "Pro",
+      "member_since": "2023-07-17",
+      "orders": [
+        {
+          "order_id": "ORD-12001",
+          "item": "Docking Station",
+          "status": "delayed",
+          "eta": "2026-08-09"
+        },
+        {
+          "order_id": "ORD-12002",
+          "item": "Docking Station",
+          "status": "cancelled",
+          "eta": "2026-08-01"
+        }
+      ]
+    },
+    "fatima.al-sayed@example.com": {
+      "name": "Fatima Al-Sayed",
+      "plan": "Basic",
+      "member_since": "2023-05-23",
+      "orders": [
+        {
+          "order_id": "ORD-12003",
+          "item": "Power Bank 20000mAh",
+          "status": "shipped",
+          "eta": "2026-07-29"
+        },
+        {
+          "order_id": "ORD-12004",
+          "item": "Ergonomic Chair Cushion",
+          "status": "delivered",
+          "eta": "2026-07-30"
+        }
+      ]
+    },
+    "lena.novak@example.com": {
+      "name": "Lena Novak",
+      "plan": "Basic",
+      "member_since": "2026-01-29",
+      "orders": [
+        {
+          "order_id": "ORD-12005",
+          "item": "Wireless Mouse",
+          "status": "cancelled",
+          "eta": "2026-08-07"
+        },
+        {
+          "order_id": "ORD-12006",
+          "item": "Ergonomic Chair Cushion",
+          "status": "cancelled",
+          "eta": "2026-07-31"
+        },
+        {
+          "order_id": "ORD-12007",
+          "item": "Power Bank 20000mAh",
+          "status": "processing",
+          "eta": "2026-08-11"
+        }
+      ]
+    },
+    "kwame.mensah@example.com": {
+      "name": "Kwame Mensah",
+      "plan": "Enterprise",
+      "member_since": "2024-07-31",
+      "orders": [
+        {
+          "order_id": "ORD-12008",
+          "item": "Webcam 1080p",
+          "status": "shipped",
+          "eta": "2026-07-26"
+        }
+      ]
+    },
+    "mei.zhang@example.com": {
+      "name": "Mei Zhang",
+      "plan": "Basic",
+      "member_since": "2025-12-07",
+      "orders": [
+        {
+          "order_id": "ORD-12009",
+          "item": "Power Bank 20000mAh",
+          "status": "shipped",
+          "eta": "2026-08-11"
+        },
+        {
+          "order_id": "ORD-12010",
+          "item": "Webcam 1080p",
+          "status": "delivered",
+          "eta": "2026-08-10"
+        }
+      ]
+    },
+    "oliver.bennett@example.com": {
+      "name": "Oliver Bennett",
+      "plan": "Pro",
+      "member_since": "2023-07-15",
+      "orders": [
+        {
+          "order_id": "ORD-12011",
+          "item": "Laptop Sleeve",
+          "status": "delayed",
+          "eta": "2026-08-12"
+        },
+        {
+          "order_id": "ORD-12012",
+          "item": "27-inch Monitor",
+          "status": "delivered",
+          "eta": "2026-08-05"
+        }
+      ]
+    },
+    "sofia.ricci@example.com": {
+      "name": "Sofia Ricci",
+      "plan": "Enterprise",
+      "member_since": "2026-01-14",
+      "orders": [
+        {
+          "order_id": "ORD-12013",
+          "item": "Wireless Mouse",
+          "status": "processing",
+          "eta": "2026-07-29"
+        },
+        {
+          "order_id": "ORD-12014",
+          "item": "Bluetooth Speaker",
+          "status": "processing",
+          "eta": "2026-08-04"
+        }
+      ]
+    }
+  }
+}
